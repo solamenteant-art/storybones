@@ -57,3 +57,11 @@ basis of the submission write-up; nothing here is polished after the fact.
   6 tests green, including "the same log writes the same brief."
 - Both apps are five screens with the same shape on purpose: one
   skeleton, two bodies. Neither imports a line from the other.
+- Layout fix, same day: the first five pushes carried absolute local
+  paths as repository paths, so the whole tree landed nested under a
+  `home/hatch/...` folder and GitHub Actions saw no workflow at all.
+  Caught by checking the deployed URL (404) instead of trusting the push
+  receipts. Re-pushed at the true root in five commits, deleted the
+  nested copies file by file, and set the Pages source to GitHub Actions.
+  Lesson kept: a push receipt proves a commit exists, not that the tree
+  is shaped the way you think it is — verify the layout, then the URL.
