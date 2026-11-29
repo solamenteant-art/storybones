@@ -13,5 +13,5 @@
 - [x] 8. Outline screen: print stylesheet + Markdown download;
       project JSON export/import
 - [x] 9. Autosave + Saved indicator; keyboard operability pass
-- [ ] 10. Deploy to GitHub Pages; acceptance path walked cold on the
+- [x] 10. Deploy to GitHub Pages; acceptance path walked cold on the
       deployed build

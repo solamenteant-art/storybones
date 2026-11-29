@@ -13,5 +13,5 @@
 - [x] 8. Brief generator (pure function, template over core queries) +
       Brief screen: print stylesheet + text/Markdown download
 - [x] 9. Autosave + Saved indicator; keyboard operability pass
-- [ ] 10. Deploy to GitHub Pages; acceptance path walked cold on the
+- [x] 10. Deploy to GitHub Pages; acceptance path walked cold on the
       deployed build

@@ -65,3 +65,11 @@ basis of the submission write-up; nothing here is polished after the fact.
   nested copies file by file, and set the Pages source to GitHub Actions.
   Lesson kept: a push receipt proves a commit exists, not that the tree
   is shaped the way you think it is — verify the layout, then the URL.
+- Deployed: GitHub Pages live at solamenteant-art.github.io/storybones
+  (landing + both apps, all verified 200). The workflow file itself had
+  to be created through the web UI — the API integration lacks the
+  workflows permission (403) — one commit, run #1 green in 33 s.
+- Cold acceptance walks passed on the deployed builds: Chapterhouse's
+  plot-hole warning fires and clears exactly as specced; Shiftline's
+  brief leads with the open stop, flags the due follow-up, and names
+  the chain a pattern. Both sample fixtures load clean.

@@ -21,6 +21,12 @@ code, two readings — that reuse is the product.
 
 *Kiroween 2026 · Skeleton Crew category.*
 
+## Live demos
+
+- **Landing:** https://solamenteant-art.github.io/storybones/
+- **Chapterhouse:** https://solamenteant-art.github.io/storybones/chapterhouse/
+- **Shiftline:** https://solamenteant-art.github.io/storybones/shiftline/
+
 ## Run it locally
 
 ```bash
