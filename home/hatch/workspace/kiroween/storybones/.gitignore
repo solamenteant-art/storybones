@@ -1,7 +1,0 @@
-node_modules/
-dist/
-*.local
-.DS_Store
-
-# NOTE: .kiro/ is deliberately NOT ignored. The spec pack is part of the
-# entry — it must be visible in the repository root.
