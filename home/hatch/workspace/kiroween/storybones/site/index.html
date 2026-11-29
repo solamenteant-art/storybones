@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Storybones — one skeleton, two bodies</title>
+    <meta
+      name="description"
+      content="One small engine — entities, events, one timeline — proven by two complete apps: Chapterhouse, a fiction scene planner, and Shiftline, a shift-incident log whose handoff brief writes itself."
+    />
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+        background: radial-gradient(1100px 550px at 70% -10%, #2e2115 0%, transparent 55%),
+                    radial-gradient(900px 500px at 15% 110%, #232a38 0%, transparent 55%), #14100c;
+        color: #f0e7d3; font-family: Georgia, "Iowan Old Style", serif;
+        padding: 2rem 1.25rem;
+      }
+      main { max-width: 880px; width: 100%; text-align: center; }
+      .kicker { letter-spacing: 0.3em; text-transform: uppercase; font-size: 0.8rem; color: #e0aa54; margin: 0; font-family: ui-monospace, Menlo, monospace; }
+      h1 { font-size: clamp(3rem, 9vw, 5.2rem); margin: 0.3rem 0 0.5rem; font-weight: 600; }
+      .sub { color: #cbbd9c; font-size: 1.15rem; max-width: 620px; margin: 0 auto 2.4rem; line-height: 1.6; }
+      .apps { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; text-align: left; }
+      @media (max-width: 700px) { .apps { grid-template-columns: 1fr; } }
+      a.app {
+        display: block; text-decoration: none; border-radius: 12px; padding: 1.6rem 1.7rem;
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+      }
+      a.app:hover { transform: translateY(-3px); }
+      a.app h2 { margin: 0 0 0.4rem; font-size: 1.7rem; }
+      a.app p { margin: 0; line-height: 1.55; }
+      .desk { background: #f5eddc; color: #2b2118; box-shadow: 0 20px 44px rgba(0,0,0,0.5); }
+      .desk p { color: #4d3f2d; }
+      .desk .go { color: #8a5410; }
+      .floor { background: #1e232e; color: #e8ecf2; border: 1px solid #333b4a; box-shadow: 0 20px 44px rgba(0,0,0,0.5); font-family: system-ui, sans-serif; }
+      .floor p { color: #b9c3d4; }
+      .floor .go { color: #e0aa54; }
+      .go { display: inline-block; margin-top: 0.9rem; font-weight: 700; }
+      footer { margin-top: 2.4rem; color: #8a7a63; font-size: 0.95rem; }
+      footer a { color: #e0aa54; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="kicker">Kiroween 2026 · Skeleton Crew</p>
+      <h1>Storybones</h1>
+      <p class="sub">
+        One small engine — <strong>entities, entries, threads, and one timeline</strong> —
+        proven by two complete apps that share every line of it. The engine knows
+        nothing about fiction or factories. The apps give those words meaning.
+      </p>
+      <div class="apps">
+        <a class="app desk" href="./chapterhouse/">
+          <h2>Chapterhouse</h2>
+          <p>A fiction writer's scene planner. Storylines as stripes, characters in
+             every scene, and a warning on the card the moment a scene sits before
+             the scene it must come after.</p>
+          <span class="go">Open the writer's desk →</span>
+        </a>
+        <a class="app floor" href="./shiftline/">
+          <h2>Shiftline</h2>
+          <p>A shift-incident log for small production teams. Log it in seconds;
+             at shift change, the handoff brief writes itself from the log —
+             still open, resolved, and what to watch first.</p>
+          <span class="go">Open the floor →</span>
+        </a>
+      </div>
+      <footer>
+        Local-first: no backend, no accounts, nothing leaves your browser. ·
+        <a href="https://github.com/solamenteant-art/storybones">The repo &amp; the spec pack</a>
+      </footer>
+    </main>
+  </body>
+</html>
